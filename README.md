@@ -28,7 +28,7 @@ Now, the server should be up and running!
 _*NOTE: Only 1 GB of free network traffic is permitted on GCP after which you will have to pay if you wish to use more data._
 
 # Client
-The client creates two threads - record-transmit and recieve-play.
+The client creates two threads - record-transmit and receive-play.
 Each thread creates two more threads that simultaneously fill and empty a shared buffer
 - record-transmit: recorder (producer) transmitter (consumer) share one buffer
 - receive-play: receiver (producer) player (consumer) share one buffer
